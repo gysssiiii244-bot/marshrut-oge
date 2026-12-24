@@ -1,0 +1,7 @@
+# Documentation only. Binaries belong in release assets.
+*
+!/.gitignore
+!/README.md
+!/PRIVACY.md
+!/LICENSE.md
+!/THIRD_PARTY_NOTICES.md
